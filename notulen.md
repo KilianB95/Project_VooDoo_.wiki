@@ -1,9 +1,23 @@
+# Dag 1
+
+12/02/2024
+Aanwezigheid: Anas, Lisa, Marcellus, Daney, Jori, Rick, Kilian
+
+•	Discord opgezet
+•	Trello opgezet
+•	Github opgezet
+•	Rolverdeling gedaan
+•	Eisen opgeschreven
+•	Ideetjes opgeschreven
+
+
+
 # Dag 2
 
 13-02-2024
 Notulen: 
 
-Aanwezigheid: Anas, Jori, Marcellus, Lisa, Rick, Kilian
+Aanwezigheid: Kilian, Anas, Jori, Marcellus, Lisa, Rick
 Niet aanwezig: Daney (ziek)
 
 Referentie opzoeken Mood en styleboards.

@@ -4,10 +4,15 @@
 Aanwezigheid: Anas, Lisa, Marcellus, Daney, Jori, Rick, Kilian
 
 •	Discord opgezet
+
 •	Trello opgezet
+
 •	Github opgezet
+
 •	Rolverdeling gedaan
+
 •	Eisen opgeschreven
+
 •	Ideetjes opgeschreven
 
 

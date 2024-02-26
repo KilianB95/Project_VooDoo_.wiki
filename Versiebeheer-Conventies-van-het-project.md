@@ -9,3 +9,10 @@ Dat geeft structuur aan de git flow en aan de branches die wij hebben dat wij al
 **Voor de Artists maken wij branches op een andere manier dan Feature, Hier maken zij gebruik van Art_Animation**
 
 Waardoor er makkelijk onderscheid kan worden gemaakt plus een duidelijke structuur.
+
+De benamingen voor Commits: Zullen en Moeten als volgt gaan, Als je een wilt Committen moet erbij komen te staan waar het specifiek over gaat of globaal als er meerdere dingen zijn gedaan, Bijvoorbeeld: 
+
+Rick heeft op de branche Feature_LevelDesign gewerkt, en heeft daarin een 2de level gemaakt met de spawn op de juiste plek, 
+entities die een specifieke plek hebben. 
+
+Dan schrijft Rick bij de Commit: 2de level gemaakt. En bij de opmerking geeft hij aan wat hij heeft gedaan in steekwoorden, zodat het duidelijk is voor ons waar aan hij heeft gewerkt. Dit geldt ook voor de Artists!

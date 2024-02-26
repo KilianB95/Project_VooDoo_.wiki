@@ -19,10 +19,10 @@ Lead Artists: Anas, Lisa
 ## Development werkproces
 
 1. Feature Research:
+De developers gaan eerst de feature opzoeken dat ze gaan maken, dit houd in kijken wat de feature inhoud wat het doet en waarvoor het gebruikt word.
 
-
-2. :
-
+2. Git brach en unity scene aanmaken:
+De developers maken een nieuwe branch aan "Origin/Feautre_NaamVanFeature" in de nieuwe branch word dan in het unity project een TestScene gemaakt "TestNaamVanFeature" dit ook in folders maken als het nodig is. 
 
 3. :
 

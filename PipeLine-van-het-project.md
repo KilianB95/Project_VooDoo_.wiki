@@ -20,17 +20,19 @@ Lead Artists: Anas, Lisa
 
 1. Feature Research:
 
-2. UI
+
+2. :
 
 
-3. Power-Ups:
+3. :
 
 
-4. Entities:
+4. :
 
  
-5. Object Pulling:
+5. :
 
-6. procedual generation:
+
+6. :
 
 

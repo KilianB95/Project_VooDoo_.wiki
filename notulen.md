@@ -44,3 +44,28 @@ Referenties pakken zodat we een idee hebben naar welke kant we toe willen gaan w
 Taken plan maken.
 
 
+
+# Dag 3
+
+26-02-2024
+Notulen: 
+
+Aanwezigheid
+
+•	Dáney ( Gaat bezig met playermovement, eventueel nog met entities )
+
+•	Jori ( Gaat bezig met powerups, dit gaat die samen met Rick bekijken)
+
+•	Kilian ( Gaat bezig met object pulling en procedural generation , en gaat met de basis van het level bezig )
+
+•	Rick ( Is met pipeline documentatie bezig, en gaat met de artist het hebben over de art style voor de UI)
+
+•	Nils ( Gaat bezig met schetsen en een begin maken met aan de style guide )
+
+•	Lisa ( Gaat beginnen met environment of UI, en eventueel even de schetsen na checken aan het einde van de dag )
+
+•	Marcellus ( Schetsen maken voor environment en als het tijd is kijken hoe die 3D naar pixel art kan doen )
+
+Afwezig
+
+•	Anas (Is later aangesloten )

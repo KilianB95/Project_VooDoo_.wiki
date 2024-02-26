@@ -21,7 +21,7 @@ Code conventions:
 
 * Als je functie enorm abstract is en meer uitleg nodig heeft, gebruik dan de [https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-studio-2010/b2s063f7(v=vs.100) XML-documentatie].
 
-* Functies met maar 1 lijn, zonder accolades ( {} ). Functies met meerdere lijnen wél met accolades.
+* If-statements met maar 1 lijn, zonder accolades ( {} ). If-statement met meerdere lijnen wél met accolades.
 (code snippet)
 
 * De gebruikte Unity versie is versie 2022.3.10f1.

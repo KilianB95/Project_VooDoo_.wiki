@@ -15,4 +15,4 @@ De benamingen voor Commits: Zullen en Moeten als volgt gaan, Als je een wilt Com
 Rick heeft op de branche Feature_LevelDesign gewerkt, en heeft daarin een 2de level gemaakt met de spawn op de juiste plek, 
 entities die een specifieke plek hebben. 
 
-Dan schrijft Rick bij de Commit: 2de level gemaakt. En bij de opmerking geeft hij aan wat hij heeft gedaan in steekwoorden, zodat het duidelijk is voor ons waar aan hij heeft gewerkt. Dit geldt ook voor de Artists!
+Dan schrijft Rick **bij de Commit: 2de level gemaakt**. En **bij de opmerking geeft hij aan wat hij heeft gedaan in steekwoorden**, zodat het duidelijk is voor ons waar aan hij heeft gewerkt. Dit geldt ook voor de Artists!

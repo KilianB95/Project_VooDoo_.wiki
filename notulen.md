@@ -25,7 +25,7 @@ Notulen:
 Aanwezigheid: Kilian, Anas, Jori, Marcellus, Lisa, Rick
 Niet aanwezig: Daney (ziek)
 
-Referentie opzoeken Mood en styleboards.
+Referentie opzoeken Mood en style boards.
 12 uur bellen met Nils Artists onder elkaar
 Begin maken van Style board.
 
@@ -52,7 +52,7 @@ Notulen:
 
 Aanwezigheid
 
-•	Dáney ( Gaat bezig met playermovement, eventueel nog met entities )
+•	Dáney ( Gaat bezig met player movement, eventueel nog met entities )
 
 •	Jori ( Gaat bezig met powerups, dit gaat die samen met Rick bekijken)
 
@@ -69,3 +69,26 @@ Aanwezigheid
 Afwezig
 
 •	Anas (Is later aangesloten )
+
+# Dag 4
+
+Afwezigheid: Daney
+
+Lisa: Overleggen met rick over UI wat hij nodig heeft, Ze gaat een placeholder maken voor de achtergrond. Dat wij als Devs krijgen voor de Background.
+
+Jori: Kijken wat hij gaat doen heeft te maken dat de player move er nog niet inzit i.v.m. dat Daney deze zou maken. En wilt zo gaan overleggen hoe we dit 
+      gaan oplossen.
+
+Anas: Vandaag Concepten maken voor Environment, Welke manieren er zijn om Pixel art te maken. Misschien zijn er ook manieren om sprites te kunnen gebruiken 
+      en wilt overleggen hoe we dit kunnen aanpakken, En Persona te maken (Doelgroep).
+
+Nils: Concepten te laten zien aan ons allemaal, Extra essence schetsen om meer beeld te krijgen, naar de kleur keuzen kijken, Naar neon achtergrond te 
+      kijken naar warme en lichte kleuren, welke onderwerpen en materialen de kleur keuze bijhoord, Hij gaat de kleur keuzen einde van de dag laten zien, 
+      Schetsen feedback en akkoord kunnen krijgen om dan uiteindelijk assets te kunnen maken.
+
+Rick: Pipeline documentatie hij wilt graag het werkproces weten van de Artists, Daarna gaat hij verder aan de UI, Voor de Settings Menu. 
+
+Marcellus: Uitzoeken hoe effects maken werkt, en hoe de pixel filter werkt en hoe dat eruit komt te zien.
+
+Kilian: Ik ga met de artists overleggen over het concept ook samen met de Devs, Proberen om vandaag Prototype uit te werken en dat we deze gezamenlijk 
+        kunnen uittesten.

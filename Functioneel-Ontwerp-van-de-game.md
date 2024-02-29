@@ -18,3 +18,33 @@ Onze game heeft de volgende Systeemeisen:
 * Windows 10 of hoger
 * Schermresolutie van 1920x1080.
 
+
+## User Interface:
+
+
+
+
+## In Game ArtStyle:
+
+De style in game wordt Pixelated, de game is in 3D alleen het is een sidescroller die er 2D uit ziet. 
+De background is via Photoshop met de hand getekend het zelfde met het character hij is gemoddeld in 3D alleen de texture van de skin van het character.
+Is in Photoshop met de hand getekend. Hetzelfde geld voor de obstacles en de power-ups.
+
+
+## Besturing:
+
+De speler beweegt doormiddel van Spatie, het lijkt alsof de speler aan het aan het rennen is alleen dat is niet zo, het lijkt doormiddel van de animatie.
+Op de speler, en doormiddel van de illusie die gegeven wordt door de achtergrond die herhaaldelijk beweegt waardoor je dus de illusie geeft,
+Dat de speler constant aan het rennen is wat eigenlijk dus niet zo is.
+
+
+## Onderdelen in de game:
+
+### Power-ups:
+
+### Highscore:
+
+### Advertenties/Reclames:
+
+
+ 

@@ -109,3 +109,7 @@ Afwezigheid: Daney, Marcellus(Later), Anas(Later)
           over de Parallax.
 
 * Jori: Hij gaat verder met de Power-Ups en zich daar verder in te verdiepen.
+
+* Anas: Aan Persona gaan werken, een logboek maken die nog gedetailleerd is. Concept art maken.
+
+* Marcellus: Begonnen aan Explosie effect en gaat daar mee verder, en de settings voor blender die goed zijn om te gebruiken voor met dit project.

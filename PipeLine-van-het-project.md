@@ -8,14 +8,6 @@ Lead Developer: Kilian
 
 Lead Artists: Anas, Lisa
 
-## Art werkproces
-
-1.
-2.
-3.
-4.
-
-
 ## Development werkproces
 
 1. Feature Research:

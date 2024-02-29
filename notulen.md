@@ -95,7 +95,7 @@ Afwezigheid: Daney
 
 # Dag 5
 
-Afwezigheid: Daney
+Afwezigheid: Daney, Marcellus(Later), Anas(Later)
 
 * Nils: Beginnen met Assets maken, met de kleur codes die we hebben, En gaat met Pixel brush werken om te kijken welke het beste is. en dat overleggen 
         met de artist of het een acceptable style is, en moet overleggen over de maat wat in Unity geimporteerd moet worden.

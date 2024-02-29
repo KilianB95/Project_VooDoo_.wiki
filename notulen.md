@@ -92,3 +92,20 @@ Afwezigheid: Daney
 
 * Kilian: Ik ga met de artists overleggen over het concept ook samen met de Devs, Proberen om vandaag Prototype uit te werken en dat we deze gezamenlijk 
         kunnen uittesten.
+
+# Dag 5
+
+Afwezigheid: Daney
+
+* Nils: Beginnen met Assets maken, met de kleur codes die we hebben, En gaat met Pixel brush werken om te kijken welke het beste is. en dat overleggen 
+        met de artist of het een acceptable style is, en moet overleggen over de maat wat in Unity geimporteerd moet worden.
+
+* Rick: Hij gaat verder met de Main Menu, een knop maken om naar tutorial scene gaat, en verder met Pipeline om daar duidelijke afspraken in te  
+        verwerken.
+
+* Lisa: Ze gaat overleggen met de Devs om te bekijken wat we allemaal nodig hebben en ze gaat typen voor de style guide. En veel vergaderen vandaag.
+
+* Kilian: Verder met de Parallax voor de background om die helemaal werkend te krijgen, Presentatie maken voor de Sprint Review, en overleggen met Lisa 
+          over de Parallax.
+
+* Jori: Hij gaat verder met de Power-Ups en zich daar verder in te verdiepen.

@@ -113,3 +113,16 @@ Afwezigheid: Daney, Marcellus(Later), Anas(Later)
 * Anas: Aan Persona gaan werken, een logboek maken die nog gedetailleerd is. Concept art maken.
 
 * Marcellus: Begonnen aan Explosie effect en gaat daar mee verder, en de settings voor blender die goed zijn om te gebruiken voor met dit project.
+
+
+# Sprint review 1
+
+Gestelde vragen:
+* Wat is de link tussen de speler en cyberpunk artstyle? Artstyle aansluiten op doelgroep.
+* Is er een verdienmodel?
+* Moeilijkheidsgraad? En hoe gaan we dat implementeren?
+* Hoe sluit het spel goed aan bij het portfolio VooDoo?
+* Wat is er speciaal aan het spel (USP)?
+
+Feedback:
+* Meer op de basis van het spel richten, huidig concept heeft weinig van de basis laten zien.

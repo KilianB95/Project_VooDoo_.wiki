@@ -138,3 +138,19 @@ Feedback:
 * Kilian: One Page Design maken en meteen afmaken, en verder met Parallax maken en functioneel maken.
 
 * Jori: Hij gaat verder met de Power-Ups.
+
+# Dag 7 (StandDown)
+
+* Afwezigheid: Daney, Lisa(Ziek naar huis)
+
+* Nils: Documentatie afgerond , assets lijst gevisualiseerd gemaakt.
+
+* Annas: Persona bijgewerkt, Game Design doc bijgewerkt, Vragen beantwoordt in document van sprint review, en met concepten bezig van de assets 
+
+* Marcellus: Advertenties schetsen gemaakt, 3D munt animatie gemaakt.
+
+* Rick: Main menu UI, Gewerkt aan volume slider nog niet gelukt, en de pipeline doc geüpdatet
+
+* Jori: Power-ups gewerkt aan de bom power-up, begin gemaakt van de player meer properties te geven muntjes bij houden + collisions basis maken.
+
+* Kilian: One page design basic basis van gemaakt, merges gedaan, Aan engels examen gewerkt.

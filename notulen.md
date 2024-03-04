@@ -127,7 +127,7 @@ Gestelde vragen:
 Feedback:
 * Meer op de basis van het spel richten, huidig concept heeft weinig van de basis laten zien.
 
-# Dag 7: 
+# Dag 7
 
 * Afwezigheid: Daney(Niet met ons gecommuniceerd), Anas(Te Laat), Marcellus & Nils(Nederlands)
 

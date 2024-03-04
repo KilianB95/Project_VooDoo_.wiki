@@ -126,3 +126,15 @@ Gestelde vragen:
 
 Feedback:
 * Meer op de basis van het spel richten, huidig concept heeft weinig van de basis laten zien.
+
+Dag 7: 
+
+Afwezigheid: Daney(Niet met ons gecommuniceerd), Anas(Te Laat), Marcellus & Nils(Nederlands)
+
+Lisa: Zij gaat zich bezig houden met Parallax placeholders maken en overleggen met de artists.
+
+Rick: Volume Slider Implementeren en Pipeline document met ons allemaal bespreken en de juiste afspraken erin te vermelden.
+
+Kilian: One Page Design maken en meteen afmaken, en verder met Parallax maken en functioneel maken.
+
+Jori: Hij gaat verder met de Power-Ups.

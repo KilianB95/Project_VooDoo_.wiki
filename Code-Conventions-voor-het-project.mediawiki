@@ -20,5 +20,8 @@
 * If-statements met maar 1 lijn, zonder accolades ( {} ). If-statement met meerdere lijnen wél met accolades.
 ** (code snippet toevoegen)
 
+* Wanneer mogelijk, gebruik een [https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/conditional-operator ternary operator] in plaats van een if-else statement.
+** (2 code snippets toevoegen, één van een if-else statement en één van de ternary operator die de if-else statement vervangd)
+
 == Overig ==
 * De gebruikte Unity versie is versie 2022.3.10f1.

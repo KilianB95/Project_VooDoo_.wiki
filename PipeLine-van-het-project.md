@@ -20,6 +20,6 @@ de developers starten opzoeken van welke varianten van de feature er zijn en op 
 
 door middel van research maken de artist een style guide die ze blijven updaten en volgen door loop van het project.
 
-## Git brach en unity scene aanmaken:
+## Git brach en unity scene:
 De developer maakt een nieuwe branch aan "Origin/Feautre_NaamVanFeature" in de nieuwe branch word dan in het unity project een TestScene gemaakt "TestNaamVanFeature" dit houd ook in folders maken als het nodig is. 
 

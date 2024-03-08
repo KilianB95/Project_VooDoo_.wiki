@@ -154,3 +154,21 @@ Feedback:
 * Jori: Power-ups gewerkt aan de bom power-up, begin gemaakt van de player meer properties te geven muntjes bij houden + collisions basis maken.
 
 * Kilian: One page design basic basis van gemaakt, merges gedaan, Aan engels examen gewerkt.
+
+# Dag 8
+
+* Een avo dag deze dag was verloren daardoor, dus wij konden geen werk verrichten die dag.
+
+# Dag 9
+
+* Afwezigheid: Anas(Later), Rick(ziek), Daney
+
+* Nils: Bananen power-ups art maken, en sprites afmaken en implementeren, en nieuwe art maken en afmaken
+
+* Marcellus: Pop-up ads af te maken, dus de advertenties maken en afmaken. Particles maken
+
+* Lisa: Parallax verder werken en nieuwe achtergronden maken.
+
+* Kilian: Spawning en Entities, Het maken van een Array en Entities die op je af kunnen komen.
+
+* Jori: Power-Ups en Ui verder werken de slider UI maken en afmaken.

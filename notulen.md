@@ -172,3 +172,17 @@ Feedback:
 * Kilian: Spawning en Entities, Het maken van een Array en Entities die op je af kunnen komen.
 
 * Jori: Power-Ups en Ui verder werken de slider UI maken en afmaken.
+
+# Dag 9 (StandDown)
+
+* Jori: De Power-Ups zijn afgerond en de UI ervoor is werkend. Placeholder-icoontjes gemaakt.
+
+* Kilian: Het spawnmechanic werkt voor 99%, kleine stukje codes moeten worden veranderd. Maandag mee verder.
+
+* Lisa: Aan achtergrond gewerkt, nog niet af, maar vol met hoop dat het wel af komt.
+
+* Anas: Bom power-up spritesheet geïmplementeerd in Unity.
+
+* Marcellus: Pop-up advertentie afgemaakt, VFX gemaakt voor als je muntjes oppakt.
+
+* Nils: Neo-Nana sprite en model gemaakt.

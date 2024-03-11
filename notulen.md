@@ -188,7 +188,7 @@ Feedback:
 * Nils: Neo-Nana sprite en model gemaakt.
 
 # Dag 10
-Afwezig: Lisa, Dáney
+Afwezig: Dáney
 
 * Anas: Probleem met bom power-up oplossen, achtergrond environments maken
 
@@ -201,3 +201,5 @@ Afwezig: Lisa, Dáney
 * Rick: Pipeline documentatie, leaderboard UI
 
 * Kilian (thuis): Verder met entities en obstakels
+
+* Lisa (thuis): Verder met de art voor parallax

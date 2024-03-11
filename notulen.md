@@ -191,8 +191,13 @@ Feedback:
 Afwezig: Lisa, Dáney
 
 * Anas: Probleem met bom power-up oplossen, achtergrond environments maken
+
 * Nils: Player animaties
+
 * Marcellus: Verder met VFX maken
+
 * Jori: Advertenties mee verder, font proberen af te maken
+
 * Rick: Pipeline documentatie, leaderboard UI
+
 * Kilian (thuis): Verder met entities en obstakels

@@ -12,7 +12,7 @@ Lead Artists: Anas, Lisa
 
 ### feature/art Research:
 dev:
-1. voor de feature word onderzocht word gekeken welke varianten er zijn van de feature, op welke manieren de features gebruikt kunnen worden. 
+1. voor de feature word onderzocht welke varianten er zijn van de feature, op welke manieren de features gebruikt kunnen worden. 
 2. er word technisch onderzoek gedaan over hoe de feature werkt en hoe de feature gebruikt gaat worden in het project. 
 3. het technisch onderzoek word vast gelegt in een .docx file bestand en door geleverd aan de rest van het team.
 
@@ -31,7 +31,7 @@ Dev:
 1. voor code word er na gekeken of er aan de code conventions is gehouden.
 2. dat de script de juiste benaming heeft voor wat het script zou moeten doen.
 3. er word nagekeken of de benamingen van de branch bij de feature kloppen zodat het duidelijk is dat er een bepaalde feature daarin word gemaakt.
-4. 
+4. als een review word gedaan, worden comments gebruikt voor feedback en goedkeuring van de pull request.
 
 Art:
 1. voor art word er nagekeken of assets, animaties ect. goed geimplementeerd worden in unity.

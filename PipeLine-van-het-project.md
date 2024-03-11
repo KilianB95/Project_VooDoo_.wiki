@@ -39,13 +39,6 @@ Art:
 3. of de benamingnen van art, models, animaties en vfx kloppen en dat ze in de juiste folders worden gedaan.
 4. er word nagekeken of de benamingen van de branch bij de art kloppen zodat het duidelijk is waarvoor deze models, 2D art, animaties etc gebruikt gaan worden.
 
-
-### Git branch en unity scene:
-1. via Github Desktop word er een nieuwe branch aan gemaakt dat over erft van de develop branch, "Feautre_NaamVanFeature".
-2. de benaming van de branch word als volgt voor development wordt het "Feautre_NaamVanFeature" en voor art "Art_NaamVanArt".
-3. in unity wordt een Scene gemaakt in de scene folder.
-4. de benaming van de scene wordt voor features "NaamVanFeature" en voor art "Art_NaamVanArt".
-
 ## Assets
 
 ### Models:

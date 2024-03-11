@@ -203,3 +203,19 @@ Afwezig: Dáney
 * Kilian (thuis): Verder met entities en obstakels
 
 * Lisa (thuis): Verder met de art voor parallax
+
+# Dag 10 (StandDown)
+
+* Nils: Begin gemaakt aan walking animation, morgen weer verder.
+
+* Marcellus: 2 extra advertenties gemaakt. VFX concepten
+
+* Anas: Spritesheet van bom en banaan powerups werkend gemaakt en naar github gepusht.
+
+* Rick: Aan de Leaderboard UI gezeten en Pipeline bijgewerkt.
+
+* Jori: Advertenties afgemaakt en probleem met fonts opgelost.
+
+* Kilian: Verder onderzoek gedaan naar het spawnalgoritme voor entities en obstakels
+
+* Lisa: Aan de parallax art gezeten

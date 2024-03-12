@@ -219,3 +219,30 @@ Afwezig: Dáney
 * Kilian: Verder onderzoek gedaan naar het spawnalgoritme voor entities en obstakels
 
 * Lisa: Aan de parallax art gezeten
+
+# Dag 11
+Afwezig: Kilian en Dáney
+
+* Lisa: Gaat werken aan de paralax achtergrond en overleggen of we die nog werkend gaan krijgen, en anders oevenen voor blendr volgende project.
+
+* Anas: Gaat aan de env werken
+
+* Rick: Gaat werken aan de pipeline documentatie en aan het scoreboard.
+
+* Jori: Highscore UI and inplementatie power-up timer sprites.
+
+* Nils: Gaat verder aan de spelerkarakteranimatie.
+
+# Dag 11 (StandDown)
+
+* Anas: Environment concept art, loopanimatie/container/powerup-icoontje geïmplementeerd
+
+* Rick: Aan leaderboard gewerkt.
+
+* Jori: Highscore UI afgemaakt, entities gefixt en power-up timer sprite geïmplementeerd
+
+* Nils: Speleranimatie afgemaakt.
+
+* Kilian: Aan object pooling gewerkt, parallax geïmplementeerd
+
+* Lisa: Parallax afgemaakt en geïmplementeerd.

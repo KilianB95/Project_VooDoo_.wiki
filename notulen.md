@@ -262,3 +262,15 @@ Afwezig: Kilian en Dáney
 * Jori: Gaat samen met Kilian aan het prototype werken.
 
 * Voor ons allen: We gaan aan de sprint presentatie werken.
+
+# Dag 12 Standown
+
+* Nils: Jump animatie afgemaakt.
+
+* Marcellus: Spritesheet en animatie gemaakt en thuis nog een sprite sheet maken.
+
+* Lisa: Heeft de devs geholpen met de implementatie.
+
+* Kilian: Samen met Jori prototype gemaakt en nog bezig + Technisch document geschreven
+
+* Jori: Samen met Kilian gewerkt aan het prototype maken.

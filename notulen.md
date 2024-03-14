@@ -246,3 +246,19 @@ Afwezig: Kilian en Dáney
 * Kilian: Aan object pooling gewerkt, parallax geïmplementeerd
 
 * Lisa: Parallax afgemaakt en geïmplementeerd.
+
+# Dag 12
+
+* Afwezigheid: Rick(Ziek), Anas, Daney
+
+* Nils: Jump Animatie maken
+
+* Marcellus: Coins Implementeren
+
+* Lisa: Gaat samen werken met devs voor het prototype om er een playable build van te maken.
+
+* Kilian: Ik ga prototype bouwen samen met Jori en met behulp van Lisa voor de art dat het goed geïmplementeerd is.
+
+* Jori: Gaat samen met Kilian aan het prototype werken.
+
+* Voor ons allen: We gaan aan de sprint presentatie werken.

@@ -41,10 +41,18 @@ Dat de speler constant aan het rennen is wat eigenlijk dus niet zo is.
 ## Onderdelen in de game:
 
 ### Power-ups:
+Bomb: Maakt de obstakels kapot als de bomb power up wordt afgeschoten.
+Banana: Geeft je een extra leven/Hit waardoor als je tegen obstakel aankomt een extra leven hebt om verder te gaan.
+Power Jump: Geeft je een Jump boost
+
+Power-Ups zijn actief voor aantal secondes en daarna zijn ze weg.
 
 ### Highscore:
+Highscore werken doormiddel van de meters die de speler heeft afgelegd.
+En met Coins kan de speler deze oppakken om zo geld te verdienen voor de upgrades of skins te kunnen kopen.
 
 ### Advertenties/Reclames:
+Advertenties komen op t moment dat de speler is afgegaan en blijven voor 30secondes aanwezig voordat ze weer weggaan. 
 
 
  

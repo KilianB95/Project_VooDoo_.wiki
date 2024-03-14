@@ -12,7 +12,7 @@ Hier vindt je de links naar de volgende producten
 
 **[Agile Planning](https://github.com/KilianB95/Project_VooDoo_/wiki/Agile-planning)**
 
-[Notulen](https://github.com/KilianB95/Project_VooDoo_/wiki/notulen)
+**[Notulen](https://github.com/KilianB95/Project_VooDoo_/wiki/notulen)**
 
 **[Test Footage](https://github.com/KilianB95/Project_VooDoo_/wiki/Test-Footage)**
 

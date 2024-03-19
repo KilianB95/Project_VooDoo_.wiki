@@ -39,10 +39,19 @@ Art:
 3. of de benamingnen van art, models, animaties en vfx kloppen en dat ze in de juiste folders worden gedaan.
 4. er word nagekeken of de benamingen van de branch bij de art kloppen zodat het duidelijk is waarvoor deze models, 2D art, animaties etc gebruikt gaan worden.
 
+
+
+
 ## Assets
 
 ### Models:
 
+
+
 ### Textures:
 
+
+
 ### 2D Art:
+
+
